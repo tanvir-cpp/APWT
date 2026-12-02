@@ -2,49 +2,53 @@
 
 AIUB Course Registration System
 
-## Home page
+## Step 1. Open /registration - Home page
 
-![Home page](Lab%20Task%201/screenshots/ss01_home.png)
+![Open /registration - Home page](Lab%20Task%201/screenshots/ss01_home.png)
 
-## Offered courses
+## Step 2. Click Courses in the nav - Offered courses
 
-![Offered courses](Lab%20Task%201/screenshots/ss02_courses.png)
+![Click Courses in the nav - Offered courses](Lab%20Task%201/screenshots/ss02_courses.png)
 
-## Course detail (CSC 2211)
+## Step 3. Click CSC 2211 - Course detail (Not eligible)
 
-![Course detail (CSC 2211)](Lab%20Task%201/screenshots/ss03_detail.png)
+![Click CSC 2211 - Course detail (Not eligible)](Lab%20Task%201/screenshots/ss03_detail.png)
 
-## 404 page
+## Step 4. Open /registration/courses/XYZ-9999 - 404 page
 
-![404 page](Lab%20Task%201/screenshots/ss04_notfound.png)
+![Open /registration/courses/XYZ-9999 - 404 page](Lab%20Task%201/screenshots/ss04_notfound.png)
 
-## Register page
+## Step 5. Click Register in the nav - Register page
 
-![Register page](Lab%20Task%201/screenshots/ss05_register.png)
+![Click Register in the nav - Register page](Lab%20Task%201/screenshots/ss05_register.png)
 
-## Success
+## Step 6. Take CSC 2106 - Success
 
-![Success](Lab%20Task%201/screenshots/ss06_success.png)
+![Take CSC 2106 - Success](Lab%20Task%201/screenshots/ss06_success.png)
 
-## Duplicate error
+## Step 7. Take CSC 2106 again - Duplicate error
 
-![Duplicate error](Lab%20Task%201/screenshots/ss07_duplicate.png)
+![Take CSC 2106 again - Duplicate error](Lab%20Task%201/screenshots/ss07_duplicate.png)
 
-## Prerequisite error
+## Step 8. Take CSC 2211 - Prerequisite error
 
-![Prerequisite error](Lab%20Task%201/screenshots/ss08_prereq.png)
+![Take CSC 2211 - Prerequisite error](Lab%20Task%201/screenshots/ss08_prereq.png)
 
-## Full course error
+## Step 9. Take CSC 1205 - Full course error
 
-![Full course error](Lab%20Task%201/screenshots/ss09_full.png)
+![Take CSC 1205 - Full course error](Lab%20Task%201/screenshots/ss09_full.png)
 
-## Credit limit error
+## Step 10. Take CSC 2209 - Success (6 / 17 credits)
 
-![Credit limit error](Lab%20Task%201/screenshots/ss10_credit.png)
+## Step 11. Take MAT 2101, ENG 2101, PHY 1101, BAE 2101 - All succeed (17 / 17 credits)
 
-## Drop and final
+## Step 12. Take CSC 2107 - Credit limit error
 
-![Drop and final](Lab%20Task%201/screenshots/ss11_drop_final.png)
+![Take CSC 2107 - Credit limit error](Lab%20Task%201/screenshots/ss10_credit.png)
+
+## Step 13. Drop PHY 1101, then take CSC 2107 - Final (15 / 17 credits)
+
+![Drop PHY 1101, then take CSC 2107 - Final (15 / 17 credits)](Lab%20Task%201/screenshots/ss11_drop_final.png)
 
 ## Code of the four checks
 
